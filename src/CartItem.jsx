@@ -6,7 +6,7 @@ function CartItem({ irA }) {
   const items = useSelector((state) => state.cart.items);
   const dispatch = useDispatch();
 
-  // calculo total de plantas y total de dinero
+  // calculo total de plantas y total de dinero s
   let totalPlantas = 0;
   let totalDinero = 0;
   items.forEach((item) => {
