@@ -3,9 +3,9 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
+  base: '/paradise-nursery/',
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
-    base: '/paradise-nursery/',
     apply: 'serve',
   },
   plugins: [react()],
